@@ -2,7 +2,7 @@
 
 A browser port of [Dolphin](https://dolphin-emu.org/) that runs GameCube games in a tab. WebAssembly emulates the console’s PowerPC CPU, WebGPU draws the frames, and Web Audio plays the sound.
 
-**[Play in your browser](https://gamecube.alishobeiri.com/)**
+**[Play in your browser](https://benm311.github.io/gcwasm)**
 
 [![Super Smash Bros. Melee running in a Chrome tab](docs/media/melee-preview.webp)](https://github.com/alishobeiri/gamecube-webgpu/raw/refs/heads/main/docs/media/melee-in-chrome.mp4)
 
